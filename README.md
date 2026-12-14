@@ -44,11 +44,26 @@ Clique nos botões da calculadora ou utilize o teclado. Pressione `AC` para limp
 Hello-World/
 ├── index.html       # Estrutura da aplicação
 ├── styles.css       # Estilos e responsividade
-├── script.js        # Lógica e operações
+├── script.js        # Interação com a interface
+├── calculator-core.js # Operações matemáticas
+├── package.json     # Comando de testes
+├── tests/           # Testes automatizados
+│   └── calculadora.test.js
+├── .github/workflows/ci.yml # Integração contínua
 ├── .gitignore       # Arquivos ignorados pelo Git
 ├── LICENSE          # Licença MIT
 └── README.md        # Documentação
 ```
+
+## Testes automatizados
+
+Com Node.js 22 ou superior, execute:
+
+```bash
+npm test
+```
+
+Os testes verificam as quatro operações, a divisão por zero e a formatação de números decimais. O GitHub Actions executa os testes automaticamente em Pull Requests e em envios para `master`.
 
 ## Testes manuais
 

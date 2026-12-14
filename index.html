@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculadora web simples, responsiva e gratuita.">
+  <title>Calculadora Web</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="calculator-core.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">FERRAMENTA ONLINE</p>
+        <h1>Calculadora</h1>
+      </div>
+      <span class="status" aria-label="Aplicação pronta"><span></span> Pronta</span>
+    </header>
+
+    <section class="calculator" aria-label="Calculadora">
+      <div class="display" aria-live="polite" aria-atomic="true">
+        <div id="previous-operand" class="previous-operand"></div>
+        <output id="current-operand" class="current-operand">0</output>
+      </div>
+
+      <div class="keypad">
+        <button class="key utility" data-action="clear">AC</button>
+        <button class="key utility" data-action="delete" aria-label="Apagar último dígito">⌫</button>
+        <button class="key operator" data-operator="÷">÷</button>
+        <button class="key operator" data-operator="×">×</button>
+
+        <button class="key" data-number="7">7</button>
+        <button class="key" data-number="8">8</button>
+        <button class="key" data-number="9">9</button>
+        <button class="key operator" data-operator="−">−</button>
+
+        <button class="key" data-number="4">4</button>
+        <button class="key" data-number="5">5</button>
+        <button class="key" data-number="6">6</button>
+        <button class="key operator" data-operator="+">+</button>
+
+        <button class="key" data-number="1">1</button>
+        <button class="key" data-number="2">2</button>
+        <button class="key" data-number="3">3</button>
+        <button class="key equals" data-action="calculate">=</button>
+
+        <button class="key zero" data-number="0">0</button>
+        <button class="key" data-action="decimal">.</button>
+      </div>
+    </section>
+
+    <section class="history" aria-labelledby="history-title">
+      <div class="history-heading">
+        <h2 id="history-title">Histórico</h2>
+        <button id="clear-history" class="text-button" type="button">Limpar</button>
+      </div>
+      <ul id="history-list" class="history-list">
+        <li class="empty-history">Suas operações aparecerão aqui.</li>
+      </ul>
+    </section>
+    <footer>Feita para cálculos rápidos do dia a dia.</footer>
+  </main>
+</body>
+</html>

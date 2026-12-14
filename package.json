@@ -1,0 +1,9 @@
+{
+  "name": "hello-world-calculadora",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Calculadora web desenvolvida com HTML, CSS e JavaScript.",
+  "scripts": {
+    "test": "node --test"
+  }
+}

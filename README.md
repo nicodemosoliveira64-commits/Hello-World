@@ -1,34 +1,72 @@
-# Hello-World
+# Calculadora Web
 
-Um repositório simples criado para praticar o uso do Git e do GitHub. Ele serve como exemplo inicial para trabalhar com arquivos, commits, branches, issues e pull requests.
+Uma calculadora simples, responsiva e acessível, desenvolvida com HTML, CSS e JavaScript puro. O projeto começou como um repositório de prática de Git/GitHub e agora contém uma aplicação web funcional.
 
-## Descrição
+## Funcionalidades
 
-O objetivo deste projeto é demonstrar a estrutura básica de um repositório e servir de espaço para exercícios de versionamento e colaboração. Atualmente, o conteúdo é introdutório e não possui uma aplicação executável.
+- Operações de adição, subtração, multiplicação e divisão.
+- Números decimais.
+- Apagar o último dígito e limpar a operação.
+- Histórico das operações realizadas, com opção de limpar.
+- Atalhos de teclado: números, `+`, `-`, `*`, `/`, `Enter`, `Backspace` e `Esc`.
+- Interface responsiva para computadores e celulares.
+- Tratamento de divisão por zero.
 
-## Instalação
+## Tecnologias
 
-Não é necessário instalar dependências para consultar este repositório. Para obter uma cópia local, tenha o Git instalado e execute:
+- HTML5
+- CSS3
+- JavaScript (sem bibliotecas ou dependências externas)
 
-```bash
-git clone https://github.com/nicodemosoliveira64-commits/Hello-World.git
-cd Hello-World
+## Como executar
+
+Não é necessário instalar nada.
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/nicodemosoliveira64-commits/Hello-World.git
+   ```
+2. Entre na pasta:
+   ```bash
+   cd Hello-World
+   ```
+3. Abra o arquivo `index.html` no navegador.
+
+Também é possível usar a extensão Live Server do Visual Studio Code.
+
+## Como usar
+
+Clique nos botões da calculadora ou utilize o teclado. Pressione `AC` para limpar a operação, `⌫` para apagar o último dígito e `=` para calcular. O histórico aparece abaixo da calculadora.
+
+## Estrutura do projeto
+
+```text
+Hello-World/
+├── index.html       # Estrutura da aplicação
+├── styles.css       # Estilos e responsividade
+├── script.js        # Lógica e operações
+├── .gitignore       # Arquivos ignorados pelo Git
+├── LICENSE          # Licença MIT
+└── README.md        # Documentação
 ```
 
-## Uso
+## Testes manuais
 
-Você pode abrir os arquivos em qualquer editor de texto. Para praticar Git, experimente criar uma branch, editar o README, registrar um commit e enviar suas alterações:
+Confira no navegador:
+- `2 + 3 = 5`
+- `9 − 4 = 5`
+- `6 × 7 = 42`
+- `8 ÷ 2 = 4`
+- `5 ÷ 0` deve exibir `Erro`
+- Em uma tela estreita, os botões devem continuar organizados e utilizáveis.
 
-```bash
-git switch -c minha-alteracao
-# Edite um arquivo do projeto
-git add .
-git commit -m "docs: atualiza documentação"
-git push -u origin minha-alteracao
-```
+## Contribuição
 
-Depois, abra um Pull Request no GitHub para propor a integração das alterações.
+1. Crie uma branch para sua alteração: `git switch -c feature/nome-da-melhoria`.
+2. Faça as alterações e teste no navegador.
+3. Registre commits seguindo Conventional Commits, por exemplo: `feat: adiciona porcentagem`.
+4. Envie a branch e abra um Pull Request descrevendo a mudança.
 
 ## Licença
 
-Este repositório ainda não possui uma licença definida. Até que um arquivo de licença seja incluído, não há concessão explícita de permissão para reutilizar, modificar ou distribuir seu conteúdo.
+Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE).

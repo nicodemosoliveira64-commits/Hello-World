@@ -42,21 +42,16 @@ function chooseOperator(nextOperator) {
   updateDisplay();
 }
 
-function calculateResult(a, op, b) {
-  const left = Number(a);
-  const right = Number(b);
-  switch (op) {
-    case "+": return left + right;
-    case "−": return left - right;
-    case "×": return left * right;
-    case "÷": return right === 0 ? null : left / right;
-    default: return right;
-  }
-}
-
-function formatResult(value) {
-  if (!Number.isFinite(value)) return "Erro";
-  return String(Number(value.toPrecision(12)));
+function calculate() {
+  if (!operator || shouldResetScreen || current === "Erro") return;
+  const expression = `${previous} ${operator} ${current}`;
+  const result = CalculatorCore.calculateResult(previous, operator, current);
+  current = result === null ? "Erro" : CalculatorCore.formatResult(result);
+  addToHistory(expression, current);
+  previous = "";
+  operator = null;
+  shouldResetScreen = true;
+  updateDisplay();
 }
 
 function addToHistory(expression, result) {
@@ -69,18 +64,6 @@ function addToHistory(expression, result) {
   resultText.textContent = result;
   item.append(expressionText, resultText);
   historyList.prepend(item);
-}
-
-function calculate() {
-  if (!operator || shouldResetScreen || current === "Erro") return;
-  const expression = `${previous} ${operator} ${current}`;
-  const result = calculateResult(previous, operator, current);
-  current = result === null ? "Erro" : formatResult(result);
-  addToHistory(expression, current);
-  previous = "";
-  operator = null;
-  shouldResetScreen = true;
-  updateDisplay();
 }
 
 function clearCalculator() {
